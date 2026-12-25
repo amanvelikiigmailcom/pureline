@@ -13,7 +13,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PURELINE - Prices | Premium Cleaning in Astana</title>
-<meta name="description" content="Transparent PURELINE prices in Astana, from 1,000 ₸ per m². Deep cleaning, post-renovation cleaning, upholstery and window cleaning. Exact price after assessment.">
+<meta name="description" content="PURELINE cleaning in Astana: get a tailored quote after a consultation and property assessment. Contact us on WhatsApp to discuss your cleaning needs.">
 <link rel="alternate" hreflang="ru" href="https://pureline.kz/prices/">
 <link rel="alternate" hreflang="en" href="https://pureline.kz/en/prices/">
 <link rel="alternate" hreflang="x-default" href="https://pureline.kz/prices/">
@@ -29,12 +29,12 @@
 .page-hero h1{font-size:clamp(32px,4.4vw,54px);line-height:1.15;margin-bottom:16px}
 .page-hero .lead{color:var(--text-on-dark-soft);font-size:17px;line-height:1.65;max-width:560px}
 .prices-section{background:var(--surface-soft);padding:72px 0 88px}
-.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:36px}
-.price-card{background:var(--surface);border:1px solid var(--surface-line);border-radius:var(--radius);padding:28px 26px;display:flex;flex-direction:column;gap:14px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.price-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:36px}
+.price-card{min-width:0;background:var(--surface);border:1px solid var(--surface-line);border-radius:var(--radius);padding:28px 26px;display:flex;flex-direction:column;gap:14px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .price-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,22,19,.08)}
 .price-card .pc-top{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
 .price-card h3{font-size:22px;line-height:1.2;color:var(--ink)}
-.price-card .pc-price{font-family:var(--serif);font-size:32px;font-weight:700;color:var(--ink);line-height:1}
+.price-card .pc-price{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--ink);line-height:1.25}
 .price-card .pc-price span{font-family:var(--sans);font-size:14px;font-weight:500;color:var(--text-soft)}
 .price-card ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:4px}
 .price-card ul li{font-size:14px;color:var(--text-soft);padding-left:18px;position:relative;line-height:1.5}
@@ -42,8 +42,8 @@
 .pc-note{margin-top:26px;background:var(--surface);border:1px dashed var(--surface-line);border-radius:14px;padding:18px 22px;font-size:14px;line-height:1.6;color:var(--text-soft);text-align:center}
 .pc-note strong{color:var(--text)}
 .pc-cta{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
-@media(max-width:980px){.price-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:640px){.price-grid{grid-template-columns:1fr}.page-hero{padding-top:112px}}
+@media(max-width:980px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.price-grid{grid-template-columns:minmax(0,1fr)}.price-card{padding:24px 22px}.page-hero{padding-top:112px}}
 </style>
 </head>
 <body>
@@ -66,8 +66,8 @@
   <div class="hero-bg"></div>
   <div class="container" data-reveal>
     <p class="eyebrow">Prices</p>
-    <h1>Transparent pricing</h1>
-    <p class="lead">An honest price list with no hidden fees. The cost depends only on the area and the type of cleaning. We calculate everything in advance and lock in the price before we start.</p>
+    <h1>A quote tailored to your needs</h1>
+    <p class="lead">We calculate the cost individually after a consultation and property assessment. We agree on the scope of work and final price with you before cleaning begins.</p>
     <div class="hero-actions" style="margin-top:26px">
       <a href="https://wa.me/77000853233?text=Hello!%20I%27d%20like%20a%20cleaning%20quote." class="btn btn-primary">WhatsApp us</a>
       <a href="tel:+77000853233" class="btn btn-ghost">+7 700 085 32 33</a>
@@ -77,13 +77,12 @@
 
 <section class="prices-section">
   <div class="container" data-reveal>
-    <p class="section-eyebrow">Price list</p>
-    <h2>from 1,000 ₸ per m²</h2>
+    <p class="section-eyebrow">Services and tailored quotes</p>
     <div class="price-grid">
       <div class="price-card">
         <div class="pc-top">Most popular</div>
         <h3>Deep cleaning</h3>
-        <div class="pc-price">from 1,000 <span>₸ / m²</span></div>
+        <div class="pc-price">On request</div>
         <ul>
           <li>Deep cleaning</li>
           <li>Extraction cleaning of carpets and sofas</li>
@@ -93,7 +92,7 @@
       <div class="price-card">
         <div class="pc-top">Heavy-duty cleaning</div>
         <h3>Cleanup after renovation / flooding / a party / fire</h3>
-        <div class="pc-price">from 1,500 <span>₸ / m²</span></div>
+        <div class="pc-price">On request</div>
         <ul>
           <li>Deep cleaning</li>
           <li>Specialized products and chemicals</li>
@@ -103,7 +102,7 @@
       <div class="price-card">
         <div class="pc-top">Best value</div>
         <h3>Monthly subscription</h3>
-        <div class="pc-price">from 2,000 <span>₸ / m²</span></div>
+        <div class="pc-price">On request</div>
         <ul>
           <li>Deep cleaning every month</li>
           <li>Maintenance cleaning every week</li>
@@ -121,13 +120,16 @@
         </ul>
       </div>
     </div>
+    <div class="pc-cta">
+      <a href="https://wa.me/77000853233?text=Hello!%20I%27d%20like%20a%20cleaning%20quote." class="btn btn-primary">Get a quote on WhatsApp</a>
+    </div>
     <div class="pc-note">This information is not a final offer or a public offer, and all terms and other provisions may be changed by the parties during negotiations. All exact terms and details are set out in the service agreement between Pureline.kz and the client.</div>
   </div>
 </section>
 
 <section class="cta">
   <div class="container cta-inner" data-reveal>
-    <h2>Need an exact quote in 10 minutes?</h2>
+    <h2>Get a quote for your cleaning</h2>
     <p style="color:var(--text-on-dark-soft);max-width:560px;margin:0 auto 28px;line-height:1.6">Send us the area and a few photos. We'll calculate the cost, suggest the best package and lock in the price.</p>
     <a href="https://wa.me/77000853233?text=Hello!%20I%27d%20like%20a%20cleaning%20quote." class="btn btn-primary">WhatsApp us</a>
   </div>
@@ -251,7 +253,7 @@
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Pureline Cleaning Prices in Astana",
+        "name": "Pureline Cleaning Services in Astana",
         "itemListElement": [
           {
             "@type": "Offer",
@@ -259,14 +261,6 @@
               "@type": "Service",
               "name": "Deep cleaning",
               "description": "Deep cleaning of rooms, bathrooms and kitchens, with accessible window washing and carpet and sofa extraction cleaning."
-            },
-            "priceCurrency": "KZT",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "minPrice": 1000,
-              "priceCurrency": "KZT",
-              "unitCode": "MTK",
-              "unitText": "m²"
             }
           },
           {
@@ -275,15 +269,6 @@
               "@type": "Service",
               "name": "Post-renovation and emergency cleaning",
               "description": "Cleaning after renovation, fire, flooding: removal of construction dust, grout, paint and tape residues."
-            },
-            "price": "1500",
-            "priceCurrency": "KZT",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "1500",
-              "priceCurrency": "KZT",
-              "unitCode": "MTK",
-              "unitText": "m²"
             }
           },
           {
@@ -292,15 +277,6 @@
               "@type": "Service",
               "name": "Monthly cleaning subscription",
               "description": "1 deep clean every month + weekly regular maintenance cleaning, bathroom disinfection, dishes and ironing."
-            },
-            "price": "2000",
-            "priceCurrency": "KZT",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "2000",
-              "priceCurrency": "KZT",
-              "unitCode": "MTK",
-              "unitText": "m² per month"
             }
           }
         ]
@@ -353,7 +329,7 @@
       "@id": "https://pureline.kz/en/prices/#webpage",
       "url": "https://pureline.kz/en/prices/",
       "name": "PURELINE - Prices | Premium Cleaning in Astana",
-      "description": "Transparent PURELINE prices in Astana, from 1,000 ₸ per m². Deep cleaning, post-renovation cleaning, upholstery and window cleaning. Exact price after assessment.",
+      "description": "PURELINE cleaning in Astana: get a tailored quote after a consultation and property assessment. Contact us on WhatsApp to discuss your cleaning needs.",
       "isPartOf": {
         "@id": "https://pureline.kz/#website"
       },
